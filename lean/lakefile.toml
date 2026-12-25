@@ -1,0 +1,5 @@
+name = "AllChannels"
+defaultTargets = ["AllChannels"]
+
+[[lean_lib]]
+name = "AllChannels"

@@ -1,0 +1,34 @@
+Residual-Risk Audit Receipt
+Paper: Shell maximality for the critical Dirac charge in every angular channel, in graphene and in higher dimensions
+Date: 2026-12-25
+
+1. Outward-Rounding, Integer-to-Decimal Printing, and 50-Digit Bound Audit
+- Audited all 21 printf/sprintf calls in code/cert_all_channels.c: zero floating-point format specifiers exist; all arithmetic is 512-bit two's-complement fixed-point integer arithmetic (256 fraction bits) with directed outward rounding.
+- Unit-tested dec() and show() in C across directed-rounding edge cases (1/3 at 20 digits, exact 1/2 with zero remainder, carry cascade across 1 - 2^(-256) into the integer part, exact 0, and 2^(-256) at 20 digits): all 5 directed-rounding cases passed.
+- Independently recomputed all 124 certified brackets in results/cert_all_channels.txt at 50 decimal digits in Python/mpmath: every bracket strictly encloses the 50-digit root or Bessel ratio (maximum printed width 1.0e-20, 0 violations).
+- Verified every published numerical value in paper.md and intro/intro.md at 50 digits:
+  * Theorem 2(b) exact rationals: q_lb(3/2) = 105/256, p_lb(3/2) = 53760/22801 = 2.357791324941888513661681505197... > 2.35.
+  * Local exponents p_{1/2} = 0.938161169365925932027471... (trunc4 = 0.9381) and p_1 = 1.736222192319715060869408... (trunc4 = 1.7362).
+  * Table 1: all 42 published nuclear-unit critical couplings match exact 4-decimal truncation of the 50-digit roots.
+  * Table 2: all 18 published graphene critical couplings match exact 5-decimal truncation of the 50-digit roots.
+  * Companion introduction rounded values (187.23, 186.95, 317.78, 318.24, 317.31, 1.74, 2.44) verified against 50-digit truth.
+- Result: PASS (0 inward-rounded digits found).
+
+2. Paired Sabotage Controls
+- Built code/cert_all_channels.c at -O2 with strict flags (-std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -fno-builtin) and ran 7 paired sabotage mutations against exact unsabotaged controls on the same program parts:
+  * S1_q_elem_bound (part 0): control PASS (rc=0) | mutated ABORT: lower bound of q (rc=2).
+  * S2_ploc_vs_2 (part 0): control PASS (rc=0) | mutated ABORT: p_loc against 2 (rc=2).
+  * S3_cert_a_lo (part 7): control PASS (rc=0) | mutated ABORT: certificate at a_lo (rc=2).
+  * S4_cert_a_hi (part 7): control PASS (rc=0) | mutated ABORT: certificate at a_hi (rc=2).
+  * S5_thm1_order (part 1): control PASS (rc=0) | mutated ABORT: Theorem 1 order (rc=2).
+  * S6_rms_order_k32 (part 3): control PASS (rc=0) | mutated ABORT: rms order (rc=2).
+  * S7_graphene_order (part 7): control PASS (rc=0) | mutated ABORT: graphene order (rc=2).
+- Result: PASS (7/7 paired sabotage controls verified at their named gates).
+
+3. Adversarial Boundary-Hypothesis Scan (Python/mpmath, 35-80 digits)
+- Scan A (Lemma 3 barrier bounds on 0 < x <= k, k >= 1/2, including exact boundaries k = 1/2, x = k, x = 1e-10 * k, non-integer k up to 250, 80 digits): 500 boundary points, 0 violations.
+- Scan B (Lemma 2 signs, Proposition 3 smallest-root property, Corollary 1 threshold a_c > k and monotonicity across k in [0.5, 15], rho in [1e-6, 20]): 130 boundary points, 0 violations.
+- Scan C (Theorem 1 shell maximality at exact boundary p = 2k: exact 65-digit Lommel virial identity (18) and Psi(s) > 0 across 320 (k, rho, s) points including k = 1/2 and s down to 1e-5, plus 120 direct nodeless-branch two-shell ODE/Bessel computations with int s^(2k) dmu = 1): 440 boundary points, 0 violations.
+- Scan D (Lemmas 4-5 and Theorem 2 failure of low moments: 300 real k in [1.5, 500] checking q_k > elementary bound, 2.35 < p_k < 2k, strict monotonicity; plus 74 explicit two-sphere laws mu_eps at small R with p < p_k right below N(R)/M(R) - 1 and at p = 2 for k >= 3/2 strictly achieving a_c(mu_eps) > a_c(delta_R)): 374 boundary points, 0 violations.
+- Total: 1,444 adversarial boundary-hypothesis points tested, 0 violations.
+- Result: PASS.

@@ -1,0 +1,6 @@
+C99 certifier build and parity record (MT-401)
+source: code/cert_all_channels.c (sha256: f964ac292dcdb6bb915283c6b47c1d85bb6c5451027266a58b0e44f5884fed06)
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -fno-builtin
+FMA=0
+-O0 == -O2 (byte-identical stdout SHA-256: adec9084e98de16dce41ddf0ea2d4b47b9fed810ca6b82ccf0fbf17eccbfd052)
+archive: results/cert_all_channels.txt

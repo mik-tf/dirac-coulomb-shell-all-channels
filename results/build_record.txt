@@ -1,0 +1,2 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -fno-builtin

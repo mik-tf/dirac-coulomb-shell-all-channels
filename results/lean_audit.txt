@@ -1,0 +1,38 @@
+✔ [2/16] Built AllChannels.Comparison (679ms)
+✔ [4/16] Built AllChannels.Jensen (633ms)
+✔ [6/16] Built AllChannels.Kernel (943ms)
+✔ [8/16] Built AllChannels.Signs (300ms)
+✔ [10/16] Built AllChannels.Exponent (589ms)
+ℹ [12/16] Built AllChannels.Axioms (199ms)
+info: AllChannels/Axioms.lean:6:0: 'AllChannels.completed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:7:0: 'AllChannels.riccati' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:8:0: 'AllChannels.uv_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:9:0: 'AllChannels.rkv_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:10:0: 'AllChannels.test_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:11:0: 'AllChannels.integrand_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:12:0: 'AllChannels.sq_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:13:0: 'AllChannels.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:14:0: 'AllChannels.wsum_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:15:0: 'AllChannels.wsum_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:16:0: 'AllChannels.jensen_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:17:0: 'AllChannels.inv_potential_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:18:0: 'AllChannels.one_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:19:0: 'AllChannels.h_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:20:0: 'AllChannels.B_derivative_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:21:0: 'AllChannels.B_derivative_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:22:0: 'AllChannels.Psi_derivative_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:23:0: 'AllChannels.virial_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:24:0: 'AllChannels.uy_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:25:0: 'AllChannels.bracket_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:26:0: 'AllChannels.Psi_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:27:0: 'AllChannels.local_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:28:0: 'AllChannels.Psi_inside_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:29:0: 'AllChannels.Psi_outside_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:30:0: 'AllChannels.upper_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:31:0: 'AllChannels.lower_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllChannels/Axioms.lean:32:0: 'AllChannels.exponent_gt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [14/16] Built AllChannels (506ms)
+Build completed successfully (16 jobs).
+
+sorry/admit/axiom/native_decide in sources: 0
+theorems: 27

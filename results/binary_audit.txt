@@ -1,0 +1,5 @@
+cert_O0: FMA 0, sqrt 0, x87 0, SSE floating arithmetic 0
+cert_O0 undefined symbols: __cxa_finalize@GLIBC_2.2.5 exit@GLIBC_2.2.5 fflush@GLIBC_2.2.5 __gmon_start__ _ITM_deregisterTMCloneTable _ITM_registerTMCloneTable __libc_start_main@GLIBC_2.34 memset@GLIBC_2.2.5 printf@GLIBC_2.2.5 setvbuf@GLIBC_2.2.5 sprintf@GLIBC_2.2.5 __stack_chk_fail@GLIBC_2.4 
+cert_O2: FMA 0, sqrt 0, x87 0, SSE floating arithmetic 0
+cert_O2 undefined symbols: __cxa_finalize@GLIBC_2.2.5 exit@GLIBC_2.2.5 fflush@GLIBC_2.2.5 __gmon_start__ _ITM_deregisterTMCloneTable _ITM_registerTMCloneTable __libc_start_main@GLIBC_2.34 __printf_chk@GLIBC_2.3.4 setvbuf@GLIBC_2.2.5 __sprintf_chk@GLIBC_2.3.4 __stack_chk_fail@GLIBC_2.4 
+O0 and O2 outputs: identical

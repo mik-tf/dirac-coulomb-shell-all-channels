@@ -1,0 +1,13 @@
+Adversarial Boundary-Hypothesis Scan Receipt (MT-425)
+Paper: Shell maximality for the critical Dirac charge in every angular channel, in graphene and in higher dimensions
+Date: 2026-12-25
+Source: Section 3 of results/residual_risk_audit_2026-12-25.txt (Python/mpmath, 35-80 digits)
+
+Summary: 1,444 adversarial boundary-hypothesis points tested across Lemma 2, Lemma 3, Lemma 4, Lemma 5, Proposition 3, Corollary 1, Theorem 1, and Theorem 2; 0 violations.
+
+- Scan A (Lemma 3 barrier bounds on 0 < x <= k, k >= 1/2, including exact boundaries k = 1/2, x = k, x = 1e-10 * k, non-integer k up to 250, 80 digits): 500 boundary points, 0 violations.
+- Scan B (Lemma 2 signs, Proposition 3 smallest-root property, Corollary 1 threshold a_c > k and monotonicity across k in [0.5, 15], rho in [1e-6, 20]): 130 boundary points, 0 violations.
+- Scan C (Theorem 1 shell maximality at exact boundary p = 2k: exact 65-digit Lommel virial identity (18) and Psi(s) > 0 across 320 (k, rho, s) points including k = 1/2 and s down to 1e-5, plus 120 direct nodeless-branch two-shell ODE/Bessel computations with int s^(2k) dmu = 1): 440 boundary points, 0 violations.
+- Scan D (Lemmas 4-5 and Theorem 2 failure of low moments: 300 real k in [1.5, 500] checking q_k > elementary bound, 2.35 < p_k < 2k, strict monotonicity; plus 74 explicit two-sphere laws mu_eps at small R with p < p_k right below N(R)/M(R) - 1 and at p = 2 for k >= 3/2 strictly achieving a_c(mu_eps) > a_c(delta_R)): 374 boundary points, 0 violations.
+
+Status: PASS

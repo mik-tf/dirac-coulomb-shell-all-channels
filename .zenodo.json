@@ -1,0 +1,44 @@
+{
+  "title": "Shell maximality for the critical Dirac charge in every angular channel, in graphene and in higher dimensions",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/dirac-coulomb-shell-all-channels",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25610954",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25571369",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "description": "<p>A spherical positive charge of total coupling a binds a Dirac particle until, at a critical coupling a_c, the lowest level of a given angular channel reaches the edge -mc^2 of the lower continuum. For the radial Dirac system with real angular parameter k &gt;= 1/2 and potential -a integral mu(ds)/max(r,s), we prove that among all charge laws mu with integral s^(2k) dmu &lt;= R^(2k) the uniform thin shell of radius R has the largest critical coupling, at every R, and is the only maximiser. The case k = 1/2 is a charged impurity centred on a gapped graphene sheet; k = 1, 2, 3, ... are the channels kappa = -k in three dimensions; k = (d-1)/2 is the lowest channel in dimension d, where the exponent 2k is d-1. The root mean square radius is therefore enough for d = 2 and d = 3. We prove that it is not enough for any k &gt;= 3/2: at small R a law with two spheres and the same root mean square radius has a larger a_c than the shell. No fixed moment works in all channels. The critical coupling of the shell solves a closed equation in Bessel functions, and a 512-bit integer interval computation encloses it, with that of the uniform ball, for six channels and for graphene.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Dirac operator",
+    "critical charge",
+    "supercritical field",
+    "finite nucleus",
+    "graphene",
+    "charged impurity",
+    "extremal problem",
+    "Bessel functions",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

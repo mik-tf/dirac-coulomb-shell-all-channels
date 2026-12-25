@@ -1,0 +1,15 @@
+"""Figure 1: the exponent p_k (certified) against 2k."""
+from common import plt, exponents, save, BLUE, RED, GREY
+pts = exponents()
+assert len(pts) == 20 and all(p < 2 * k for k, p in pts)
+k, p = zip(*pts)
+fig, ax = plt.subplots(figsize=(5.8, 3.6))
+ax.plot([0.5, 10], [1, 20], color=BLUE, lw=1.4)
+ax.plot(k, p, "o", color=RED, ms=4)
+ax.axhline(2, color=GREY, lw=0.9, ls="--")
+ax.text(6.3, 14.6, "$2k$: shell optimal\non and above", color=BLUE, ha="right", va="center")
+ax.text(10.0, 5.6, "$p_k$: shell fails below", color=RED, ha="right", va="center")
+ax.text(10.0, 1.1, "root mean square, $p=2$", color=GREY, ha="right", va="center")
+ax.set_xlabel("angular parameter $k$"); ax.set_ylabel("moment exponent $p$")
+ax.set_xlim(0, 10.3); ax.set_ylim(0, 20.5)
+save(fig, "exponents.png")

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Shell maximality for the critical Dirac charge in every angular channel, in graphene and in higher dimensions"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: https://orcid.org/0009-0003-0017-7658
+    affiliation: "Independent researcher"
+date-released: 2026-12-25
+version: "1.0"
+repository-code: https://github.com/mik-tf/dirac-coulomb-shell-all-channels
+license: CC-BY-4.0
+keywords:
+  - "Dirac operator"
+  - "critical charge"
+  - "supercritical field"
+  - "finite nucleus"
+  - "graphene"
+  - "charged impurity"
+  - "extremal problem"
+  - "Bessel functions"
+  - "interval arithmetic"
