@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-25.
+Version 1.0.1, 2026-12-25.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641775.svg)](https://doi.org/10.5281/zenodo.25641775)
 
 A spherical positive charge of total coupling $a$ binds a Dirac particle until, at a critical coupling $a_c$, the lowest level of a given angular channel reaches the edge $-mc^2$ of the lower continuum. The paper determines which spherical charge distribution of a given size has the largest critical coupling in every real angular channel $k\ge 1/2$.
 

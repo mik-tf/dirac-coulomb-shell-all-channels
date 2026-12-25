@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirac operator, critical charge, supercritical field, finite nucleus, graphene, charged impurity, extremal problem, Bessel functions, interval arithmetic.
 
-*Version 1.0, 2026-12-25. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641775](https://doi.org/10.5281/zenodo.25641775). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -540,7 +540,7 @@ The result concerns the kernel $1/\max(r,s)$ and spherical laws. Charges confine
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/dirac-coulomb-shell-all-channels; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/dirac-coulomb-shell-all-channels (DOI: 10.5281/zenodo.25641775).
 
 The files that accompany the paper are the following.
 
